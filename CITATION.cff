@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AHCA-X: Adaptive Hybrid Compression Algorithm Guided by XAI"
+authors:
+- family-names: "PATEL"
+  given-names: "AMISHABEN"
+
+version: 1.0.0
+date-released: 2026-12-02
+repository-code: "https://github.com/amisha279/AHCA-X"
+license: "Apache-2.0"
+url: "https://github.com/amisha279/AHCA-X"
